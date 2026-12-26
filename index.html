@@ -2,107 +2,80 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>张烨 Ye Zhang · 武汉大学 Wuhan University</title>
-<meta name="description" content="张烨的个人主页 · Ye Zhang — Artificial intelligence at Wuhan University. Remote sensing, language models and computer architecture.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ye Zhang 张烨 | Wuhan University 武汉大学</title>
+<meta name="description" content="张烨，武汉大学人工智能专业。Ye Zhang, Wuhan University. Research on multimodal models for remote sensing.">
 <style>
 *{box-sizing:border-box}
-html{scroll-padding-top:25px}
-body{margin:0;background:#fafaf6;color:#192f2a;font:16px/1.7 Arial,"Microsoft YaHei",sans-serif}
-header,main,footer{width:min(1080px,89%);margin:auto}
-header,nav,footer,.hero,h2,.links,.award{display:flex;align-items:center}
-header,footer,.hero{justify-content:space-between}
-header{height:88px;border-bottom:1px solid #d6ded8}
-a{color:inherit;text-decoration:none}
-nav{gap:34px;font-size:14px}
-a:hover,summary:hover{color:#14845f}
-.logo{display:flex;gap:12px;align-items:center;font: bold 21px Georgia}
-.logo svg{width:36px}
-.hero{padding:76px 0 84px;position:relative}
-.bio{width:61%;z-index:1}
-small,time,footer{font:13px/1.6 Consolas,monospace;color:#326855}
-small{letter-spacing:1.6px;text-transform:uppercase}
+body{max-width:874px;margin:auto;padding:52px 28px 0;color:#222934;font:16px/1.6 Arial,"Microsoft YaHei",sans-serif}
+a{color:#1462a2;text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+header,article{display:grid;align-items:center;gap:44px;grid-template-columns:1fr 176px}
+header img{width:100%;border-radius:8px}
 h1,h2,h3,p{margin:0}
-h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:400}
-h1{font-size:clamp(56px,7vw,92px);letter-spacing:-.05em;line-height:1.25;margin:12px 0 20px}
-h1 span{font: .48em SimSun,serif;letter-spacing:.05em;margin-left:10px}
-p{max-width:570px}
-.en{color:#546660;margin-top:9px;line-height:1.55}
-.links{gap:14px;margin-top:28px}
-.links a{border:1px solid #afc1b9;padding:8px 19px;border-radius:6px;font-size:14px}
-.links a:first-child{background:#174f40;color:white;border-color:#174f40}
-.links a:hover{box-shadow:0 0 0 3px #bed7c9}
-.art{width:38%;position:relative;text-align:center}
-.art:before{content:"";position:absolute;inset:-20% -13% -20% -28%;background:url(images/terrain.svg) center/100% auto no-repeat;mask-image:linear-gradient(90deg,transparent,#000 35%,#000 80%,transparent);opacity:.55}
-img{width:64%;position:relative;border-radius:50% 50% 12px 12px;display:block;margin:auto;outline:7px solid #fafaf6}
-section{margin-bottom:72px}
-h2{gap:18px;font-size:38px;letter-spacing:-1px;line-height:1.3;padding-bottom:20px;border-bottom:1px solid #849d91}
-h2 span{font:16px Arial,sans-serif;letter-spacing:2px;color:#406455}
-summary,.award{display:grid;grid-template-columns:14% 1fr auto;border-bottom:1px solid #d6ded8;align-items:center;padding:24px 0}
-summary{cursor:pointer;list-style:none}
-summary::-webkit-details-marker{display:none}
-h3{font-size:25px;line-height:1.35}
-h3 span,.award span{display:block;font:15px/1.6 Arial,sans-serif;color:#52685f;margin-top:5px}
-summary:after{content:"+";font:24px Arial;color:#25654e;width:34px;text-align:center;border:1px solid #b7c8bd;border-radius:50%;line-height:32px}
-details[open] summary:after{content:"−"}
-details[open] summary{border:0}
-article{padding:0 7% 24px 14%;border-bottom:1px solid #d6ded8}
-article p{max-width:720px}
-.award b{font-weight:500;color:#206049;font-size:14px}
-footer{padding:0 0 40px}
-@media(max-width:760px){
-header{height:74px}nav{gap:16px;font-size:13px}.logo{font-size:0;gap:0}
-.hero{padding:44px 0 55px}.bio{width:100%}.art{position:absolute;right:0;top:39px;width:min(26%,100px)}.art img{width:85%;outline-width:3px}
-h1{font-size:clamp(36px,9vw,54px);margin:7px 0 34px}h1 span{margin-left:3px}
-small{font-size:10px;letter-spacing:.5px}p{font-size:15px}
-h2{font-size:30px;gap:12px}h2 span{font-size:14px}
-summary,.award{grid-template-columns:1fr auto;gap:6px 12px;padding:18px 0}
-time,.award b{grid-column:1/-1}h3{font-size:21px}article{padding-left:0}section{margin-bottom:48px}
+h1,h2{font-weight:500;line-height:1.3;color:#15283d}
+h1{font-size:36px}
+h1 span{font-size:27px;margin-left:8px}
+p{margin-top:10px}
+[lang=en],.award span{color:#45505d}
+nav{display:flex;gap:14px;margin-top:15px;font-size:15px;color:#9aa6b1}
+h2{margin:38px 0 20px;font-size:25px;border-bottom:1px solid #ced7e0;padding-bottom:9px}
+h2 span{font-size:18px;margin-left:6px}
+article{grid-template-columns:202px 1fr;gap:26px;font-size:15px}
+figure{margin:0}
+figure img{display:block;width:100%;border-radius:4px}
+figcaption{font-size:12px;text-align:center;color:#606b77;margin-top:5px}
+h3{font-size:19px;color:#183f65}
+h3 span{display:block;font:normal 16px/1.4 Arial,sans-serif;margin-top:3px}
+.meta{color:#795321;font-size:14px;margin-top:8px}
+.award{display:grid;grid-template-columns:55px 1fr auto;gap:8px;font-size:15px;margin-bottom:18px}
+.award span{display:block;font-size:14px}
+time,footer{color:#596775}
+.award b{font-weight:400;font-size:14px}
+footer{display:flex;justify-content:space-between;border-top:1px solid #ced7e0;margin-top:35px;padding:18px 0;font-size:13px}
+@media(max-width:700px){
+body{padding:26px 19px 0;font-size:15px}
+header{display:block;position:relative}
+header img{position:absolute;right:0;top:0;width:76px}
+h1{font-size:28px;padding:6px 0 4px}
+h1 span{font-size:20px}
+.school{margin-right:84px;min-height:60px;font-size:14px}
+article{display:flex;flex-direction:column-reverse;gap:16px}
+figure{width:min(100%,280px)}
+.award{grid-template-columns:42px 1fr;gap:3px}
+.award b{grid-column:2;color:#795321}
+h2{margin-top:30px}
+nav{gap:9px;font-size:14px;flex-wrap:wrap}
 }
-@media(max-width:390px){nav{gap:10px}.art{top:47px}h1 span{display:block;margin:4px 0}h1{margin-bottom:18px}}
 </style>
 </head>
 <body id="top">
 <header>
-<a class="logo" href="#top" aria-label="Ye Zhang"><svg viewBox="0 0 40 40" fill="#185540" aria-hidden="true"><path d="M1 3h9l8 12L26 3h10L21 24v13h-8V22zM25 26l13-18v12l-7 10h7v7H25z"/></svg>Ye Zhang</a>
-<nav><a href="#about">About 简介</a><a href="#work">Work 项目</a><a href="#awards">Awards 荣誉</a></nav>
+<div>
+<h1>Ye Zhang <span>张烨</span></h1>
+<p class="school"><a href="https://www.whu.edu.cn/">武汉大学</a>计算机学院 · 人工智能专业<br><span lang="en">Wuhan University · 2022–2026</span></p>
+<p>我关注多模态大模型如何理解遥感影像，尤其是如何让模型用自然语言描述图像中的地物及其空间关系。</p>
+<p lang="en">I studied artificial intelligence at the School of Computer Science, Wuhan University. I’m interested in how multimodal models describe geographic features and their spatial relationships in remote sensing imagery.</p>
+<nav><a href="https://github.com/kitepape">GitHub</a> / <a href="#work">Research 科研</a> / <a href="#awards">Awards 荣誉</a></nav>
+</div>
+<img src="images/ye.png" alt="张烨 Ye Zhang">
 </header>
 <main>
-<div class="hero" id="about">
-<div class="bio">
-<small>Wuhan University · 2022–2026</small>
-<h1 lang="en">Ye Zhang <span lang="zh-CN">张烨</span></h1>
-<p>我在武汉大学计算机学院修读人工智能专业，研究兴趣包括遥感影像理解和大语言模型推理加速，也参与过 CPU 设计与量子编程。</p>
-<p class="en" lang="en">I studied artificial intelligence at Wuhan University’s School of Computer Science. My interests include remote sensing and efficient language model inference. I’ve also worked on CPU design and quantum programming.</p>
-<div class="links"><a href="https://github.com/kitepape">GitHub　↗</a><a href="#work">查看项目　↓</a></div>
-</div>
-<div class="art"><img src="images/ye.png" alt="张烨 Ye Zhang"></div>
-</div>
 <section id="work">
-<h2>Selected Work <span>精选项目</span></h2>
-<details>
-<summary><time>2025</time><h3>Multimodal Remote Sensing<span>慧眼星联 · 遥感影像解译</span></h3></summary>
-<article><p>我负责遥感影像分块、数据清洗与预处理，并使用 LLaMA-Factory 对九格多模态大模型进行两阶段 LoRA 微调。</p><p class="en" lang="en">I tiled and cleaned remote sensing imagery, then used LLaMA-Factory to fine-tune the JiuGe multimodal model in two LoRA stages.</p></article>
-</details>
-<details>
-<summary><time>2025</time><h3>Speculative Decoding for Code Generation<span>代码生成中的动态步长推测解码</span></h3></summary>
-<article><p>我实现了动态调整推测步长的解码策略。在项目实验中，模型每秒生成的 token 数比基准方法提高了 3%。</p><p class="en" lang="en">I implemented speculative decoding with an adaptive draft length. In our experiments, token throughput increased by 3% over the baseline.</p></article>
-</details>
-<details>
-<summary><time>2025</time><h3>HyperFlow CPU<span>基于 Verilog 的 LoongArch32 处理器设计</span></h3></summary>
-<article><p>作为项目负责人，我重构了流水线，设计并集成了地址转换后备缓冲器（TLB），实现了基于局部历史表的分支预测器。</p><p class="en" lang="en">I led the project, redesigned the pipeline, integrated a translation lookaside buffer and implemented a local-history branch predictor.</p></article>
-</details>
-<details>
-<summary><time>2025</time><h3>Emergency Mapping<span>应急星图 · 遥感救灾地图</span></h3></summary>
-<article><p>我用 LangChain 和 DeepSeek 开发了具备遥感知识的智能体，并使用 Django 实现了地图平台的后端。</p><p class="en" lang="en">I built a remote sensing assistant with LangChain and DeepSeek and developed the Django backend for a disaster response map.</p></article>
-</details>
-<details>
-<summary><time>2024</time><h3>Quantum Circuit Optimization<span>面向 PUBO 问题的 QAOA 电路优化</span></h3></summary>
-<article><p>为在真实量子芯片上求解多项式无约束二元优化问题，我将示例电路的深度从约 16,000 层降至 1,700 层以下。</p><p class="en" lang="en">I reduced the example circuit’s depth from roughly 16,000 layers to fewer than 1,700 for a QAOA experiment on quantum hardware.</p></article>
-</details>
+<h2>Research <span>科研项目</span></h2>
+<article>
+<figure><img src="images/remote-sensing.png" alt="河流与农田的俯视示意图"><figcaption>遥感场景示意图 · Illustration</figcaption></figure>
+<div>
+<h3>慧眼星联，AI 遥感——一站式遥感解译大模型研究
+<span lang="en">Huiyan Xinglian: A Multimodal Model for Remote Sensing Image Interpretation</span></h3>
+<p class="meta">省级大学生创新训练项目 · 项目负责人 · 2025.03–2025.11<br>
+Provincial Undergraduate Innovation Training Program · Project Lead</p>
+<p>我负责文献调研和遥感影像的分块、清洗与预处理，使用 LLaMA-Factory 对九格多模态大模型进行两阶段 LoRA 微调，并与团队共同开发了解译平台的前后端。</p>
+<p lang="en">I led the literature review, tiled and cleaned remote sensing images, and fine-tuned the JiuGe multimodal model in two LoRA stages using LLaMA-Factory. I also co-developed the platform’s front end and back end.</p>
+</div>
+</article>
 </section>
-<section id="awards">
-<h2>Awards <span>竞赛荣誉</span></h2>
+<section id="awards"><h2>Awards <span>竞赛荣誉</span></h2>
 <div class="award"><time>2025</time><div>挑战杯人工智能+挑战赛<span>Challenge Cup AI+ Competition</span></div><b>挑战之星 · 特等奖第一名 / Grand Prize, 1st</b></div>
 <div class="award"><time>2025</time><div>全国大学生计算机系统能力大赛 · 龙芯杯<span>Loongson Cup CPU Design Competition</span></div><b>全国三等奖 / National Third Prize</b></div>
 <div class="award"><time>2025</time><div>中国大学生计算机设计大赛 · 中南地区赛<span>Chinese Collegiate Computing Competition</span></div><b>地区一等奖 / Regional First Prize</b></div>
